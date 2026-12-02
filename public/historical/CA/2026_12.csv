@@ -1,0 +1,59 @@
+State,County,FIPS,SAIDI,SAIFI,Date
+California,Alameda,06001,,0.0,2026-12-01
+California,Alpine,06003,,0.0,2026-12-01
+California,Amador,06005,,0.0,2026-12-01
+California,Butte,06007,,0.0,2026-12-01
+California,Calaveras,06009,,0.0,2026-12-01
+California,Colusa,06011,,0.0,2026-12-01
+California,Contra Costa,06013,,0.0,2026-12-01
+California,Del Norte,06015,,0.0,2026-12-01
+California,El Dorado,06017,,0.0,2026-12-01
+California,Fresno,06019,,0.0,2026-12-01
+California,Glenn,06021,,0.0,2026-12-01
+California,Humboldt,06023,,0.0,2026-12-01
+California,Imperial,06025,,0.0,2026-12-01
+California,Inyo,06027,,0.0,2026-12-01
+California,Kern,06029,,0.0,2026-12-01
+California,Kings,06031,,0.0,2026-12-01
+California,Lake,06033,,0.0,2026-12-01
+California,Lassen,06035,,0.0,2026-12-01
+California,Los Angeles,06037,,0.0,2026-12-01
+California,Madera,06039,,0.0,2026-12-01
+California,Marin,06041,,0.0,2026-12-01
+California,Mariposa,06043,,0.0,2026-12-01
+California,Mendocino,06045,,0.0,2026-12-01
+California,Merced,06047,,0.0,2026-12-01
+California,Modoc,06049,,0.0,2026-12-01
+California,Mono,06051,,0.0,2026-12-01
+California,Monterey,06053,,0.0,2026-12-01
+California,Napa,06055,,0.0,2026-12-01
+California,Nevada,06057,,0.0,2026-12-01
+California,Orange,06059,,0.0,2026-12-01
+California,Placer,06061,,0.0,2026-12-01
+California,Plumas,06063,,0.0,2026-12-01
+California,Riverside,06065,,0.0,2026-12-01
+California,Sacramento,06067,,0.0,2026-12-01
+California,San Benito,06069,,0.0,2026-12-01
+California,San Bernardino,06071,,0.0,2026-12-01
+California,San Diego,06073,,0.0,2026-12-01
+California,San Francisco,06075,,0.0,2026-12-01
+California,San Joaquin,06077,,0.0,2026-12-01
+California,San Luis Obispo,06079,,0.0,2026-12-01
+California,San Mateo,06081,,0.0,2026-12-01
+California,Santa Barbara,06083,,0.0,2026-12-01
+California,Santa Clara,06085,0.2658387329013679,0.0503959683225342,2026-12-01
+California,Santa Cruz,06087,,0.0,2026-12-01
+California,Shasta,06089,,0.0,2026-12-01
+California,Sierra,06091,,0.0,2026-12-01
+California,Siskiyou,06093,,0.0,2026-12-01
+California,Solano,06095,,0.0,2026-12-01
+California,Sonoma,06097,,0.0,2026-12-01
+California,Stanislaus,06099,,0.0,2026-12-01
+California,Sutter,06101,,0.0,2026-12-01
+California,Tehama,06103,,0.0,2026-12-01
+California,Trinity,06105,,0.0,2026-12-01
+California,Tulare,06107,,0.0,2026-12-01
+California,Tuolumne,06109,,0.0,2026-12-01
+California,Ventura,06111,,0.0,2026-12-01
+California,Yolo,06113,,0.0,2026-12-01
+California,Yuba,06115,,0.0,2026-12-01
