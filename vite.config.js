@@ -4,8 +4,6 @@ import tailwindcss from "@tailwindcss/vite";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import wasm from "vite-plugin-wasm";
-import topLevelAwait from "vite-plugin-top-level-await";
 
 const ROOT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.resolve(ROOT_DIR, "public");
@@ -66,7 +64,10 @@ function dataManifest() {
 // https://vite.dev/config/
 export default defineConfig({
   base: "/grower-dashboard/",
-  plugins: [react(), tailwindcss(), wasm(), topLevelAwait(), dataManifest()],
+  // No wasm / top-level-await plugins: the top-level-await plugin transpiles every
+  // chunk, including maplibre's web worker, which then crashes with
+  // "__publicField is not defined" and the basemap never draws in production.
+  plugins: [react(), tailwindcss(), dataManifest()],
   resolve: {
     alias: {
       "@": path.resolve(ROOT_DIR, "./src"),
