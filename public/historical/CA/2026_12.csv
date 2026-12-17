@@ -1,62 +1,62 @@
 State,County,FIPS,SAIDI,SAIFI,Date
-California,Alameda,06001,,0.0,2026-12-15
-California,Alpine,06003,,0.0,2026-12-15
-California,Amador,06005,,0.0,2026-12-15
-California,Butte,06007,,0.0,2026-12-15
-California,Calaveras,06009,,0.0,2026-12-15
-California,Colusa,06011,,0.0,2026-12-15
-California,Contra Costa,06013,,0.0,2026-12-15
-California,Del Norte,06015,,0.0,2026-12-15
-California,El Dorado,06017,,0.0,2026-12-15
-California,Fresno,06019,,0.0,2026-12-15
-California,Glenn,06021,,0.0,2026-12-15
-California,Humboldt,06023,,0.0,2026-12-15
-California,Imperial,06025,,0.0,2026-12-15
-California,Inyo,06027,,0.0,2026-12-15
-California,Kern,06029,,0.0,2026-12-15
-California,Kings,06031,,0.0,2026-12-15
-California,Lake,06033,,0.0,2026-12-15
-California,Lassen,06035,,0.0,2026-12-15
-California,Los Angeles,06037,,0.0,2026-12-15
-California,Madera,06039,,0.0,2026-12-15
-California,Marin,06041,,0.0,2026-12-15
-California,Mariposa,06043,,0.0,2026-12-15
-California,Mendocino,06045,,0.0,2026-12-15
-California,Merced,06047,,0.0,2026-12-15
-California,Modoc,06049,,0.0,2026-12-15
-California,Mono,06051,,0.0,2026-12-15
-California,Monterey,06053,,0.0,2026-12-15
-California,Napa,06055,,0.0,2026-12-15
-California,Nevada,06057,,0.0,2026-12-15
-California,Orange,06059,,0.0,2026-12-15
-California,Placer,06061,,0.0,2026-12-15
-California,Plumas,06063,,0.0,2026-12-15
-California,Riverside,06065,,0.0,2026-12-15
-California,Sacramento,06067,,0.0,2026-12-15
-California,San Benito,06069,,0.0,2026-12-15
-California,San Bernardino,06071,,0.0,2026-12-15
-California,San Diego,06073,,0.0,2026-12-15
-California,San Francisco,06075,,0.0,2026-12-15
-California,San Joaquin,06077,,0.0,2026-12-15
-California,San Luis Obispo,06079,,0.0,2026-12-15
-California,San Mateo,06081,,0.0,2026-12-15
-California,Santa Barbara,06083,,0.0,2026-12-15
-California,Santa Clara,06085,0.03286281429201588,0.05249228054697839,2026-12-15
-California,Santa Cruz,06087,,0.0,2026-12-15
-California,Shasta,06089,,0.0,2026-12-15
-California,Sierra,06091,,0.0,2026-12-15
-California,Siskiyou,06093,,0.0,2026-12-15
-California,Solano,06095,,0.0,2026-12-15
-California,Sonoma,06097,,0.0,2026-12-15
-California,Stanislaus,06099,,0.0,2026-12-15
-California,Sutter,06101,,0.0,2026-12-15
-California,Tehama,06103,,0.0,2026-12-15
-California,Trinity,06105,,0.0,2026-12-15
-California,Tulare,06107,,0.0,2026-12-15
-California,Tuolumne,06109,,0.0,2026-12-15
-California,Ventura,06111,,0.0,2026-12-15
-California,Yolo,06113,,0.0,2026-12-15
-California,Yuba,06115,,0.0,2026-12-15
+California,Alameda,06001,,0.0,2026-12-16
+California,Alpine,06003,,0.0,2026-12-16
+California,Amador,06005,,0.0,2026-12-16
+California,Butte,06007,,0.0,2026-12-16
+California,Calaveras,06009,,0.0,2026-12-16
+California,Colusa,06011,,0.0,2026-12-16
+California,Contra Costa,06013,,0.0,2026-12-16
+California,Del Norte,06015,,0.0,2026-12-16
+California,El Dorado,06017,,0.0,2026-12-16
+California,Fresno,06019,,0.0,2026-12-16
+California,Glenn,06021,,0.0,2026-12-16
+California,Humboldt,06023,,0.0,2026-12-16
+California,Imperial,06025,,0.0,2026-12-16
+California,Inyo,06027,,0.0,2026-12-16
+California,Kern,06029,,0.0,2026-12-16
+California,Kings,06031,,0.0,2026-12-16
+California,Lake,06033,,0.0,2026-12-16
+California,Lassen,06035,,0.0,2026-12-16
+California,Los Angeles,06037,,0.0,2026-12-16
+California,Madera,06039,,0.0,2026-12-16
+California,Marin,06041,,0.0,2026-12-16
+California,Mariposa,06043,,0.0,2026-12-16
+California,Mendocino,06045,,0.0,2026-12-16
+California,Merced,06047,,0.0,2026-12-16
+California,Modoc,06049,,0.0,2026-12-16
+California,Mono,06051,,0.0,2026-12-16
+California,Monterey,06053,,0.0,2026-12-16
+California,Napa,06055,,0.0,2026-12-16
+California,Nevada,06057,,0.0,2026-12-16
+California,Orange,06059,,0.0,2026-12-16
+California,Placer,06061,,0.0,2026-12-16
+California,Plumas,06063,,0.0,2026-12-16
+California,Riverside,06065,,0.0,2026-12-16
+California,Sacramento,06067,,0.0,2026-12-16
+California,San Benito,06069,,0.0,2026-12-16
+California,San Bernardino,06071,,0.0,2026-12-16
+California,San Diego,06073,,0.0,2026-12-16
+California,San Francisco,06075,,0.0,2026-12-16
+California,San Joaquin,06077,,0.0,2026-12-16
+California,San Luis Obispo,06079,,0.0,2026-12-16
+California,San Mateo,06081,,0.0,2026-12-16
+California,Santa Barbara,06083,,0.0,2026-12-16
+California,Santa Clara,06085,0.016459074733096084,0.012455516014234875,2026-12-16
+California,Santa Cruz,06087,,0.0,2026-12-16
+California,Shasta,06089,,0.0,2026-12-16
+California,Sierra,06091,,0.0,2026-12-16
+California,Siskiyou,06093,,0.0,2026-12-16
+California,Solano,06095,,0.0,2026-12-16
+California,Sonoma,06097,,0.0,2026-12-16
+California,Stanislaus,06099,,0.0,2026-12-16
+California,Sutter,06101,,0.0,2026-12-16
+California,Tehama,06103,,0.0,2026-12-16
+California,Trinity,06105,,0.0,2026-12-16
+California,Tulare,06107,,0.0,2026-12-16
+California,Tuolumne,06109,,0.0,2026-12-16
+California,Ventura,06111,,0.0,2026-12-16
+California,Yolo,06113,,0.0,2026-12-16
+California,Yuba,06115,,0.0,2026-12-16
 California,Alameda,6001,,0.0,2026-12-01
 California,Alpine,6003,,0.0,2026-12-01
 California,Amador,6005,,0.0,2026-12-01
@@ -637,3 +637,61 @@ California,Tuolumne,6109,,0.0,2026-12-14
 California,Ventura,6111,,0.0,2026-12-14
 California,Yolo,6113,,0.0,2026-12-14
 California,Yuba,6115,,0.0,2026-12-14
+California,Alameda,6001,,0.0,2026-12-15
+California,Alpine,6003,,0.0,2026-12-15
+California,Amador,6005,,0.0,2026-12-15
+California,Butte,6007,,0.0,2026-12-15
+California,Calaveras,6009,,0.0,2026-12-15
+California,Colusa,6011,,0.0,2026-12-15
+California,Contra Costa,6013,,0.0,2026-12-15
+California,Del Norte,6015,,0.0,2026-12-15
+California,El Dorado,6017,,0.0,2026-12-15
+California,Fresno,6019,,0.0,2026-12-15
+California,Glenn,6021,,0.0,2026-12-15
+California,Humboldt,6023,,0.0,2026-12-15
+California,Imperial,6025,,0.0,2026-12-15
+California,Inyo,6027,,0.0,2026-12-15
+California,Kern,6029,,0.0,2026-12-15
+California,Kings,6031,,0.0,2026-12-15
+California,Lake,6033,,0.0,2026-12-15
+California,Lassen,6035,,0.0,2026-12-15
+California,Los Angeles,6037,,0.0,2026-12-15
+California,Madera,6039,,0.0,2026-12-15
+California,Marin,6041,,0.0,2026-12-15
+California,Mariposa,6043,,0.0,2026-12-15
+California,Mendocino,6045,,0.0,2026-12-15
+California,Merced,6047,,0.0,2026-12-15
+California,Modoc,6049,,0.0,2026-12-15
+California,Mono,6051,,0.0,2026-12-15
+California,Monterey,6053,,0.0,2026-12-15
+California,Napa,6055,,0.0,2026-12-15
+California,Nevada,6057,,0.0,2026-12-15
+California,Orange,6059,,0.0,2026-12-15
+California,Placer,6061,,0.0,2026-12-15
+California,Plumas,6063,,0.0,2026-12-15
+California,Riverside,6065,,0.0,2026-12-15
+California,Sacramento,6067,,0.0,2026-12-15
+California,San Benito,6069,,0.0,2026-12-15
+California,San Bernardino,6071,,0.0,2026-12-15
+California,San Diego,6073,,0.0,2026-12-15
+California,San Francisco,6075,,0.0,2026-12-15
+California,San Joaquin,6077,,0.0,2026-12-15
+California,San Luis Obispo,6079,,0.0,2026-12-15
+California,San Mateo,6081,,0.0,2026-12-15
+California,Santa Barbara,6083,,0.0,2026-12-15
+California,Santa Clara,6085,0.0328628142920158,0.0524922805469783,2026-12-15
+California,Santa Cruz,6087,,0.0,2026-12-15
+California,Shasta,6089,,0.0,2026-12-15
+California,Sierra,6091,,0.0,2026-12-15
+California,Siskiyou,6093,,0.0,2026-12-15
+California,Solano,6095,,0.0,2026-12-15
+California,Sonoma,6097,,0.0,2026-12-15
+California,Stanislaus,6099,,0.0,2026-12-15
+California,Sutter,6101,,0.0,2026-12-15
+California,Tehama,6103,,0.0,2026-12-15
+California,Trinity,6105,,0.0,2026-12-15
+California,Tulare,6107,,0.0,2026-12-15
+California,Tuolumne,6109,,0.0,2026-12-15
+California,Ventura,6111,,0.0,2026-12-15
+California,Yolo,6113,,0.0,2026-12-15
+California,Yuba,6115,,0.0,2026-12-15
